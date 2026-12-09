@@ -1,0 +1,312 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Step-Ahead BGCSE">
+    <meta name="author" content="">
+    <title>Step-Ahead BGCSE</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/water.css@2/out/water.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <style>
+        /* Dark mode support */
+        [data-theme="dark"] {
+            color-scheme: dark;
+        }
+        [data-theme="light"] {
+            color-scheme: light;
+        }
+    </style>
+    
+    <style>
+        /* Smooth scrolling for anchor links */
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-theme="light">
+    
+    <style>
+        /* Prevent body scroll - make container fill viewport */
+        html, body {
+            height: 100%;
+            margin: 0;
+            overflow: hidden !important;
+            position: fixed;
+            width: 100%;
+        }
+
+        /* Flex container fills viewport */
+        .sidebar-layout {
+            height: 100vh;
+            width: 100vw;
+            position: fixed;
+            top: 0;
+            left: 0;
+        }
+
+        /* Main content scrolls independently */
+        .main-content-scroll {
+            height: 100vh;
+            overflow-y: auto;
+            overflow-x: hidden;
+        }
+    </style>
+
+    <div class="flex sidebar-layout">
+        
+    <!-- Sidebar Navigation -->
+    <aside id="sidebar" class="sidebar">
+        <div class="sidebar-header">
+            <h4 class="sidebar-title">Step-Ahead BGCSE</h4>
+            <button class="sidebar-close" id="sidebarClose" aria-label="Close sidebar">
+                ✕
+            </button>
+        </div>
+        <nav class="sidebar-nav">
+            <a class="sidebar-link" href="index.html">
+                    <span class="sidebar-link-icon">•</span>
+                    API Reference
+                </a>
+                <a class="sidebar-link" href="examples.html">
+                    <span class="sidebar-link-icon">•</span>
+                    Examples
+                </a>
+                <a class="sidebar-link" href="faq.html">
+                    <span class="sidebar-link-icon">•</span>
+                    FAQ
+                </a>
+                <a class="sidebar-link" href="hero-section.html">
+                    <span class="sidebar-link-icon">•</span>
+                    Hero Section
+                </a>
+                <a class="sidebar-link" href="features.html">
+                    <span class="sidebar-link-icon">•</span>
+                    Features
+                </a>
+                <a class="sidebar-link" href="testimonials.html">
+                    <span class="sidebar-link-icon">•</span>
+                    Testimonials
+                </a>
+                <a class="sidebar-link" href="pricing.html">
+                    <span class="sidebar-link-icon">•</span>
+                    Pricing
+                </a>
+                <a class="sidebar-link" href="call-to-action.html">
+                    <span class="sidebar-link-icon">•</span>
+                    Call to Action
+                </a>
+                <a class="sidebar-link" href="team.html">
+                    <span class="sidebar-link-icon">•</span>
+                    Team
+                </a>
+                <a class="sidebar-link" href="blog-list.html">
+                    <span class="sidebar-link-icon">•</span>
+                    Blog List
+                </a>
+                <a class="sidebar-link" href="blog-post.html">
+                    <span class="sidebar-link-icon">•</span>
+                    Blog Post
+                </a>
+                <a class="sidebar-link" href="login.html">
+                    <span class="sidebar-link-icon">•</span>
+                    Login
+                </a>
+                <a class="sidebar-link" href="contact-form.html">
+                    <span class="sidebar-link-icon">•</span>
+                    Contact Form
+                </a>
+                <a class="sidebar-link" href="dashboard.html">
+                    <span class="sidebar-link-icon">•</span>
+                    Dashboard
+                </a>
+                <a class="sidebar-link" href="analytics.html">
+                    <span class="sidebar-link-icon">•</span>
+                    Analytics
+                </a>
+                <a class="sidebar-link" href="user-profile.html">
+                    <span class="sidebar-link-icon">•</span>
+                    User Profile
+                </a>
+                <a class="sidebar-link" href="settings.html">
+                    <span class="sidebar-link-icon">•</span>
+                    Settings
+                </a>
+                <a class="sidebar-link" href="data-table.html">
+                    <span class="sidebar-link-icon">•</span>
+                    Data Table
+                </a>
+        </nav>
+        <div class="sidebar-footer">
+            
+            <button class="btn btn-secondary sidebar-theme-toggle" onclick="toggleDarkMode()" aria-label="Toggle dark mode">
+                <span class="icon">🌙</span> Toggle Theme
+            </button>
+        </div>
+    </aside>
+
+    <!-- Mobile Toggle Button -->
+    <button class="sidebar-toggle" id="sidebarToggle" aria-label="Toggle sidebar">
+        ☰
+    </button>
+
+    <!-- Sidebar Overlay for mobile -->
+    <div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+        <!-- Main Content Area -->
+        <main class="flex-1 main-content-scroll">
+            
+    <section id="call-to-action" class="cta" style="background-color: #f59e0b;">
+        <div class="container text-center">
+            <h2 class="cta-title">Ready to Get Started?</h2>
+            <p class="cta-description">Join thousands of users who are already building amazing projects</p>
+            <div class="cta-actions">
+                <button class="btn btn-light btn-lg">Start Now</button>
+                <button class="btn btn-outline btn-lg">Contact Us</button>
+            </div>
+        </div>
+    </section>
+
+    
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6">
+                    <h5 class="footer-title">Step-Ahead BGCSE</h5>
+                    <p class="footer-text">Building the future of web</p>
+                </div>
+                <div class="col-md-3">
+                    <h6 class="footer-heading">Links</h6>
+                    <ul class="footer-links">
+                        <li><a href="index.html">API Reference</a></li>
+                        <li><a href="examples.html">Examples</a></li>
+                        <li><a href="faq.html">FAQ</a></li>
+                        <li><a href="hero-section.html">Hero Section</a></li>
+                        <li><a href="features.html">Features</a></li>
+                        <li><a href="testimonials.html">Testimonials</a></li>
+                        <li><a href="pricing.html">Pricing</a></li>
+                        <li><a href="call-to-action.html">Call to Action</a></li>
+                        <li><a href="team.html">Team</a></li>
+                        <li><a href="blog-list.html">Blog List</a></li>
+                        <li><a href="blog-post.html">Blog Post</a></li>
+                        <li><a href="login.html">Login</a></li>
+                        <li><a href="contact-form.html">Contact Form</a></li>
+                        <li><a href="dashboard.html">Dashboard</a></li>
+                        <li><a href="analytics.html">Analytics</a></li>
+                        <li><a href="user-profile.html">User Profile</a></li>
+                        <li><a href="settings.html">Settings</a></li>
+                        <li><a href="data-table.html">Data Table</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-3">
+                    <h6 class="footer-heading">Connect</h6>
+                    <div class="footer-social">
+                        <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" title="Twitter">𝕏</a>
+                        <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" title="Facebook">f</a>
+                        <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" title="LinkedIn">in</a>
+                    </div>
+                </div>
+            </div>
+            <hr class="footer-divider">
+            <div class="footer-copyright text-center">
+                <p>&copy; 2026 Step-Ahead BGCSE. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+        </main>
+    </div>
+        <script src="https://unpkg.com/aos@2.3.4/dist/aos.css"></script>
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/lodash@4.17.21/lodash.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/moment@2.30.1/moment.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/axios@1.6.7/dist/axios.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/alpinejs@3.13.5/dist/cdn.min.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/d3@7.8.5/dist/d3.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/apexcharts@3.45.2/dist/apexcharts.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/animejs@3.2.1/lib/anime.min.js"></script>
+
+    <script>
+        // Initialize AOS (Animate On Scroll)
+        AOS.init({
+            duration: 800,
+            once: true,
+            offset: 100
+        });
+    </script>
+
+    <script>
+        // Dark mode toggle
+        function toggleDarkMode() {
+            const body = document.body;
+            const currentTheme = body.getAttribute('data-theme');
+            const newTheme = currentTheme === 'dark' ? 'light' : 'dark';
+            body.setAttribute('data-theme', newTheme);
+            localStorage.setItem('theme', newTheme);
+        }
+
+        // Load saved theme
+        const savedTheme = localStorage.getItem('theme') || 'light';
+        document.body.setAttribute('data-theme', savedTheme);
+    </script>
+
+    <script>
+        // Sidebar toggle for mobile
+        document.addEventListener('DOMContentLoaded', function() {
+            const sidebar = document.getElementById('sidebar');
+            const sidebarToggle = document.getElementById('sidebarToggle');
+            const sidebarClose = document.getElementById('sidebarClose');
+            const sidebarOverlay = document.getElementById('sidebarOverlay');
+
+            // Toggle sidebar on button click
+            sidebarToggle?.addEventListener('click', function() {
+                sidebar?.classList.add('show');
+                sidebarOverlay?.classList.add('show');
+            });
+
+            // Close sidebar on close button click
+            sidebarClose?.addEventListener('click', function() {
+                sidebar?.classList.remove('show');
+                sidebarOverlay?.classList.remove('show');
+            });
+
+            // Close sidebar when clicking overlay
+            sidebarOverlay?.addEventListener('click', function() {
+                sidebar?.classList.remove('show');
+                sidebarOverlay?.classList.remove('show');
+            });
+
+            // Close sidebar when clicking a navigation link on mobile
+            const sidebarLinks = sidebar?.querySelectorAll('a');
+            sidebarLinks?.forEach(link => {
+                link.addEventListener('click', function() {
+                    if (window.innerWidth < 768) {
+                        sidebar?.classList.remove('show');
+                        sidebarOverlay?.classList.remove('show');
+                    }
+                });
+            });
+
+            // Smooth scroll for sidebar links
+            sidebarLinks?.forEach(link => {
+                link.addEventListener('click', function(e) {
+                    const href = this.getAttribute('href');
+                    if (href && href.startsWith('#')) {
+                        e.preventDefault();
+                        const target = document.querySelector(href);
+                        if (target) {
+                            target.scrollIntoView({ behavior: 'smooth' });
+                        }
+                    }
+                });
+            });
+        });
+    </script>
+    <script src="js/script.js"></script>
+</body>
+</html>
